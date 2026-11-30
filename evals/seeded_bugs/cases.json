@@ -1,0 +1,502 @@
+[
+  {
+    "case": 0,
+    "brief_id": "briefs-00",
+    "injected": "brand_color"
+  },
+  {
+    "case": 1,
+    "brief_id": "briefs-07",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 2,
+    "brief_id": "briefs-14",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 3,
+    "brief_id": "briefs-21",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 4,
+    "brief_id": "briefs-28",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 5,
+    "brief_id": "briefs-05",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 6,
+    "brief_id": "briefs-12",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 7,
+    "brief_id": "briefs-19",
+    "injected": "brand_font"
+  },
+  {
+    "case": 8,
+    "brief_id": "briefs-26",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 9,
+    "brief_id": "briefs-03",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 10,
+    "brief_id": "briefs-01",
+    "injected": "brand_color"
+  },
+  {
+    "case": 11,
+    "brief_id": "briefs-08",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 12,
+    "brief_id": "briefs-15",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 13,
+    "brief_id": "briefs-22",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 14,
+    "brief_id": "briefs-29",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 15,
+    "brief_id": "briefs-06",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 16,
+    "brief_id": "briefs-13",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 17,
+    "brief_id": "briefs-20",
+    "injected": "brand_font"
+  },
+  {
+    "case": 18,
+    "brief_id": "briefs-27",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 19,
+    "brief_id": "briefs-04",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 20,
+    "brief_id": "briefs-02",
+    "injected": "brand_color"
+  },
+  {
+    "case": 21,
+    "brief_id": "briefs-09",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 22,
+    "brief_id": "briefs-16",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 23,
+    "brief_id": "briefs-23",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 24,
+    "brief_id": "briefs-00",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 25,
+    "brief_id": "briefs-07",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 26,
+    "brief_id": "briefs-14",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 27,
+    "brief_id": "briefs-21",
+    "injected": "brand_font"
+  },
+  {
+    "case": 28,
+    "brief_id": "briefs-28",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 29,
+    "brief_id": "briefs-05",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 30,
+    "brief_id": "briefs-03",
+    "injected": "brand_color"
+  },
+  {
+    "case": 31,
+    "brief_id": "briefs-10",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 32,
+    "brief_id": "briefs-17",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 33,
+    "brief_id": "briefs-24",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 34,
+    "brief_id": "briefs-01",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 35,
+    "brief_id": "briefs-08",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 36,
+    "brief_id": "briefs-15",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 37,
+    "brief_id": "briefs-22",
+    "injected": "brand_font"
+  },
+  {
+    "case": 38,
+    "brief_id": "briefs-29",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 39,
+    "brief_id": "briefs-06",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 40,
+    "brief_id": "briefs-04",
+    "injected": "brand_color"
+  },
+  {
+    "case": 41,
+    "brief_id": "briefs-11",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 42,
+    "brief_id": "briefs-18",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 43,
+    "brief_id": "briefs-25",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 44,
+    "brief_id": "briefs-02",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 45,
+    "brief_id": "briefs-09",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 46,
+    "brief_id": "briefs-16",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 47,
+    "brief_id": "briefs-23",
+    "injected": "brand_font"
+  },
+  {
+    "case": 48,
+    "brief_id": "briefs-00",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 49,
+    "brief_id": "briefs-07",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 50,
+    "brief_id": "briefs-05",
+    "injected": "brand_color"
+  },
+  {
+    "case": 51,
+    "brief_id": "briefs-12",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 52,
+    "brief_id": "briefs-19",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 53,
+    "brief_id": "briefs-26",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 54,
+    "brief_id": "briefs-03",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 55,
+    "brief_id": "briefs-10",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 56,
+    "brief_id": "briefs-17",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 57,
+    "brief_id": "briefs-24",
+    "injected": "brand_font"
+  },
+  {
+    "case": 58,
+    "brief_id": "briefs-01",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 59,
+    "brief_id": "briefs-08",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 60,
+    "brief_id": "briefs-06",
+    "injected": "brand_color"
+  },
+  {
+    "case": 61,
+    "brief_id": "briefs-13",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 62,
+    "brief_id": "briefs-20",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 63,
+    "brief_id": "briefs-27",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 64,
+    "brief_id": "briefs-04",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 65,
+    "brief_id": "briefs-11",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 66,
+    "brief_id": "briefs-18",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 67,
+    "brief_id": "briefs-25",
+    "injected": "brand_font"
+  },
+  {
+    "case": 68,
+    "brief_id": "briefs-02",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 69,
+    "brief_id": "briefs-09",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 70,
+    "brief_id": "briefs-07",
+    "injected": "brand_color"
+  },
+  {
+    "case": 71,
+    "brief_id": "briefs-14",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 72,
+    "brief_id": "briefs-21",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 73,
+    "brief_id": "briefs-28",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 74,
+    "brief_id": "briefs-05",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 75,
+    "brief_id": "briefs-12",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 76,
+    "brief_id": "briefs-19",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 77,
+    "brief_id": "briefs-26",
+    "injected": "brand_font"
+  },
+  {
+    "case": 78,
+    "brief_id": "briefs-03",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 79,
+    "brief_id": "briefs-10",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 80,
+    "brief_id": "briefs-08",
+    "injected": "brand_color"
+  },
+  {
+    "case": 81,
+    "brief_id": "briefs-15",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 82,
+    "brief_id": "briefs-22",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 83,
+    "brief_id": "briefs-29",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 84,
+    "brief_id": "briefs-06",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 85,
+    "brief_id": "briefs-13",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 86,
+    "brief_id": "briefs-20",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 87,
+    "brief_id": "briefs-27",
+    "injected": "brand_font"
+  },
+  {
+    "case": 88,
+    "brief_id": "briefs-04",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 89,
+    "brief_id": "briefs-11",
+    "injected": "a11y:heading-order"
+  },
+  {
+    "case": 90,
+    "brief_id": "briefs-09",
+    "injected": "brand_color"
+  },
+  {
+    "case": 91,
+    "brief_id": "briefs-16",
+    "injected": "missing_cta"
+  },
+  {
+    "case": 92,
+    "brief_id": "briefs-23",
+    "injected": "horizontal_overflow"
+  },
+  {
+    "case": 93,
+    "brief_id": "briefs-00",
+    "injected": "banned_phrase"
+  },
+  {
+    "case": 94,
+    "brief_id": "briefs-07",
+    "injected": "missing_disclaimer"
+  },
+  {
+    "case": 95,
+    "brief_id": "briefs-14",
+    "injected": "a11y:image-alt"
+  },
+  {
+    "case": 96,
+    "brief_id": "briefs-21",
+    "injected": "a11y:color-contrast"
+  },
+  {
+    "case": 97,
+    "brief_id": "briefs-28",
+    "injected": "brand_font"
+  },
+  {
+    "case": 98,
+    "brief_id": "briefs-05",
+    "injected": "brand_spacing"
+  },
+  {
+    "case": 99,
+    "brief_id": "briefs-12",
+    "injected": "a11y:heading-order"
+  }
+]

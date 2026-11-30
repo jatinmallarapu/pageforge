@@ -1,0 +1,13 @@
+{
+  "lighthouse_version": "12.8.2",
+  "form_factor": "mobile",
+  "scores": {
+    "performance": 0.97,
+    "accessibility": 1,
+    "best-practices": 0.96,
+    "seo": 0.91
+  },
+  "lcp_ms": 2142.194,
+  "cls": 0,
+  "scope": "one generated fixture page; simulated mobile audit; not a conversion or field-performance estimate"
+}

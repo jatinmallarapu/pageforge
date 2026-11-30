@@ -1,0 +1,314 @@
+{
+  "status": "complete",
+  "scope": "full",
+  "evidence_type": "deterministic_fixture_real_browser",
+  "generated_at": "2026-11-30T02:20:41.444811+00:00",
+  "python": "3.12.10",
+  "n_briefs": 30,
+  "warmup_briefs": 10,
+  "memory_frozen_during_eval": true,
+  "table": [
+    {
+      "config": "single",
+      "n": 30,
+      "pass_at_1": 0.2,
+      "pass_at_3": 0.2,
+      "mean_repairs": 0,
+      "mean_latency_ms": 3411.664333333333,
+      "api_cost_usd": 0.0,
+      "model_calls": 0,
+      "errors": 0
+    },
+    {
+      "config": "repair",
+      "n": 30,
+      "pass_at_1": 0.2,
+      "pass_at_3": 0.6,
+      "mean_repairs": 1.8,
+      "mean_latency_ms": 8319.261,
+      "api_cost_usd": 0.0,
+      "model_calls": 0,
+      "errors": 0
+    },
+    {
+      "config": "grounded",
+      "n": 30,
+      "pass_at_1": 0.2,
+      "pass_at_3": 1,
+      "mean_repairs": 0.8,
+      "mean_latency_ms": 6281.383666666667,
+      "api_cost_usd": 0.0,
+      "model_calls": 0,
+      "errors": 0
+    },
+    {
+      "config": "memory",
+      "n": 30,
+      "pass_at_1": 0.8,
+      "pass_at_3": 1,
+      "mean_repairs": 0.2,
+      "mean_latency_ms": 3933.66,
+      "api_cost_usd": 0.0,
+      "model_calls": 0,
+      "errors": 0
+    }
+  ],
+  "seeded_defects": 100,
+  "caught": 100,
+  "catch_rate": 1.0,
+  "catch_rate_wilson_95": [
+    0.9630051925239981,
+    0.9999999999999999
+  ],
+  "clean_controls": [
+    {
+      "brief_id": "briefs-00",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-01",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-02",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-03",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-04",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-05",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-06",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-07",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-08",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-09",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-10",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-11",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-12",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-13",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-14",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-15",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-16",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-17",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-18",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-19",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-20",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-21",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-22",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-23",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-24",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-25",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-26",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-27",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-28",
+      "passed": true,
+      "codes": []
+    },
+    {
+      "brief_id": "briefs-29",
+      "passed": true,
+      "codes": []
+    }
+  ],
+  "clean_false_positive_rate": 0,
+  "defects_per_class": {
+    "brand_color": 10,
+    "missing_cta": 10,
+    "horizontal_overflow": 10,
+    "banned_phrase": 10,
+    "missing_disclaimer": 10,
+    "a11y:image-alt": 10,
+    "a11y:color-contrast": 10,
+    "brand_font": 10,
+    "brand_spacing": 10,
+    "a11y:heading-order": 10
+  },
+  "duration_seconds": 1117.522664200049,
+  "source_sha256": {
+    "pageforge/api.py": "f90074a1979767b3071bbc1f2156b12db2bf814c47da25206d5856c5b4802a16",
+    "pageforge/cli.py": "d6d5e571006ad4298687e39358931e22e92952ef869d567864941de99780bdc0",
+    "pageforge/fixtures.py": "a1708246388410c4f7b75504336dd66cd9a329d175d05bd272b534aa6550ee87",
+    "pageforge/graph.py": "3c0c21f6f4848c14a035ebd638129ef9145d1096c5e113a7b8dd1cd7baf6e31e",
+    "pageforge/judge.py": "6f2f7e086d336378d86194cdfb003767a77ba5dcfb482f49c4b2f3b877a9d5a1",
+    "pageforge/memory.py": "65059dee0a01151b14a678472b31edb39c42b29f59651f206b2af18e39a7f73c",
+    "pageforge/models.py": "403d49742db543066849d4a7327acd1b5557cb92bdf849cfcb76cb274f42f1fd",
+    "pageforge/providers.py": "5b04fa73c84d3c31dfce69df94ebbc215844efffa52c63eea1e5a78bca85463c",
+    "pageforge/sandbox.py": "26c84857cf484743167916c284ccf3441331728ad3f053df027b194feb57644c",
+    "pageforge/storage.py": "1c7c53be62d6f737f811687609bedebbaef98b7b46a7f1d9fd82c23e65aea535",
+    "pageforge/telemetry.py": "8bb5246b67390096255c9a6accc5f543b1d0bb005999a83e21598eac97e95fbf",
+    "pageforge/worker.py": "851010291d4c318bac352aa2d56e1bf859f62bd7b7bb8d777629814dd671502f",
+    "pageforge/__init__.py": "359b9daf1fd3628c546de0986e0ef2b71a035f39ed210bae1c29d1edd8563e93",
+    "sandbox/ast.mjs": "7b5352da0ecea8b4d9bcf2dca6e021df2d23df28fef78f9d1dd19737c7137d40",
+    "sandbox/check.mjs": "e75c10ca15431c9a8f5b9036c1082178f7b195bcbd08a8fb3adf8360d4195789",
+    "sandbox/daemon.mjs": "10f93b399938568f7dd2c248f85b4fab1bd862aedc2b9364b51e5c3db8ef0def",
+    "sandbox/lighthouse.mjs": "d635667c03ea0584ee40493c7434c8ecec0c58e54df919dd769a945bc4e59d18",
+    "sandbox/patch.mjs": "25cf7a1624e7f1f55699f53a17010124c2d1faae2a9e2d121036d92d5bf4cdf3",
+    "sandbox/patch.test.mjs": "d549360f8a3e0e9a27d0d57ec64e20055b9e8fd588c649072e7eed5a052b1510",
+    "evals/run_eval.py": "ef4f7ca7180aa7d8cb486db4f3302751ec250943c811860de3c4db985d59b85b",
+    "evals/__init__.py": "bc315ee059970f44df7549e4f76eb0cdc96c4a69cfb453779f76910e4173cd1f",
+    "evals/seeded_unique.py": "0b5f89e0c62464e763d80c81fc7577d4f393dc7f6d5249da76ffc283b347d890"
+  },
+  "definitions": {
+    "pass_at_1": "first browser check passed",
+    "pass_at_3": "passed within first three checks, not three repairs",
+    "repairs": "up to three repairs/four checks",
+    "cost": "$0 API for fixture provider; excludes local compute",
+    "limitation": "Mechanically controlled fixtures do not estimate live LLM quality or causal memory benefit."
+  },
+  "browser_environment": {
+    "chromium": "159.0.8154.6",
+    "node": "v22.16.0",
+    "platform": "win32"
+  },
+  "input_sha256": {
+    "evals/briefs/00.json": "a2358fe7d5cf84f4a72ba892937d9829faacdb719a2139b1952358381faf4030",
+    "evals/briefs/01.json": "d34a6d0d7d827948a57061c4f774a0eb2a0e527b752a297bb70e2a848fb0d9d6",
+    "evals/briefs/02.json": "22f0dd489e8439085a7cb0ef96e4350338f62443eb46dc442bbbc9058520dad3",
+    "evals/briefs/03.json": "345cd352881a6428c2eaf25ba007eeec9d459327aea74918b236d592f486d693",
+    "evals/briefs/04.json": "47374f3e0fcd7f62359f829cc2faa78ea664475344c82d45755f460d5fc9b2c4",
+    "evals/briefs/05.json": "448b647905761bfa4ff74d896606b622ba196817aeee59d7390bd60427006e06",
+    "evals/briefs/06.json": "c7f778bbe9e43d7599fe9744af57b3679754636ddd999926b743865976d9a95e",
+    "evals/briefs/07.json": "23b4803f97915351d0763946592c7e7728b223d0865728e73594c8bf4233c6a4",
+    "evals/briefs/08.json": "8048da15ba8d3372010861a6e02f58ab37bac555a693a96ef8473c778a124272",
+    "evals/briefs/09.json": "7707b194274f4e45e40a693eef17798a8dfb599538815c450df1b469080fcac9",
+    "evals/briefs/10.json": "4e8e32c81bdab47a63f718071c9f1ef28cf15684a53270d9a5bebf3aaf77de50",
+    "evals/briefs/11.json": "adc377939a783e918e17c699e4d82c92e81cda325a5451296cfe3270bb6bd603",
+    "evals/briefs/12.json": "d6b74c3ecf7a83e004b34c2e166477836900847f2f553576d7219eea9dfdde29",
+    "evals/briefs/13.json": "f1422d777651532c4f4e81a804b57ec61a6022f15ef1497be1b83eaa261a22ab",
+    "evals/briefs/14.json": "cc8479e4fb0691791d3b6c662279fa6ea4843a8ce7a1e259ccaf205a749d1571",
+    "evals/briefs/15.json": "0444f73e06e8a104cecb5671e7efa418cd94715ff96a7f1debd79318ec686ad7",
+    "evals/briefs/16.json": "40d2d3a138ca0eaaa98dffb54e658f339a8543620a41f157c6255aff5a4215d9",
+    "evals/briefs/17.json": "a3c65a9bc90a85f7ddcac717d524790941e5113ce353dfce896f8581d1f45659",
+    "evals/briefs/18.json": "6521c1a666985c8dc1dd810d8e99d4a5d0944a3ae2c4bbff662381499dd301c0",
+    "evals/briefs/19.json": "129864b6d5c11cf4a5ab63d840ef049630fcddf03a82634f756b41bdda5c0aff",
+    "evals/briefs/20.json": "574928a2d48f938f5e0019b7149e6380bc49aab2551577058e8a2d8170b4465d",
+    "evals/briefs/21.json": "41e2a3e434e8c385c5ee21b3e8f39951ece2d3e5bc270f9175b8f65cba9c0c57",
+    "evals/briefs/22.json": "134dcf238087c82094f41a969e5d7cde1c614f6f19b405ff8dcb286baee3672b",
+    "evals/briefs/23.json": "8ed51a37562d13c5a6e65c9542de06b829dac9d0bb6793500b9e0a80bda723be",
+    "evals/briefs/24.json": "e05a008ef139f40a1d176f40438888b32eab4e443d8251b599100418006b2028",
+    "evals/briefs/25.json": "534b39c6e3a2245a224800028b0d675b81c07a1d38228b2b6052c90e720900e2",
+    "evals/briefs/26.json": "1d3c74db4e63852a71400a37f9b4d31c9aed3d34077db3316063e30cc5a34b08",
+    "evals/briefs/27.json": "fff65442e77eeddd743e05c8c3677de7280a312bc8be1e6e88a6fe9c804bb43c",
+    "evals/briefs/28.json": "64509c0b54a87acf69579b30fc009780069055bdcae1f9decf6b8669dc8da1b0",
+    "evals/briefs/29.json": "0fd4a83e50b01122b05316183d857c625fa41f8915c339645ce097bed6cdb41a",
+    "evals/warmup/00.json": "ac6c471832c769243e4ceb94821b40a0355f2ea01a7320b046e76e06c95d0d74",
+    "evals/warmup/01.json": "5037cdb0e2117035a208272803fdfb3c7c705447904380a436aa5b623551b59d",
+    "evals/warmup/02.json": "258744c7e0914d5b0af0069b004147b659fcb9a191be8a6a9beb0ab5e843c41a",
+    "evals/warmup/03.json": "e51fbc8e750ff74a6bd9b3cdbdc0248cddf42251919cc7f524ad312ca00a54c8",
+    "evals/warmup/04.json": "4ebc163d1e6e88621073dcbad96469061c7b11f9929f60072a30a92a9f734148",
+    "evals/warmup/05.json": "a48978a73e25a8e941c85ccb12dc11ad322d01362cdc8922e66c7174da75a245",
+    "evals/warmup/06.json": "2df61c6ac4a63025521a080684c9a3a8cb61c54b10529add73a701c75afc2d6c",
+    "evals/warmup/07.json": "c6319f845773bda7c4d8a7a1e9fd4d52133a4e3326b759e86c559dda2d2ce66b",
+    "evals/warmup/08.json": "98e750c7a6272d50cac58b901cecc420e7c9f28a21bf737a2008a628dca8e081",
+    "evals/warmup/09.json": "08a7ab0d66279ed5b42d1b64e4438d43ddaa9e84a2134d9a64cf90115fcecbd7",
+    "package-lock.json": "414572227bd0c93334e3fa0f62e8876d6e26a133037f705eaa03c5bc3dcca712",
+    "requirements.lock.txt": "e61cfe818b48aa3cd71d04abe12ed4d7754a2742b821d5938b411b8dc0de2dba",
+    "evals/seeded_bugs/cases.json": "be362033798898fd51dfd7e5eef49551177268d640febc2b9df365e399f16821"
+  },
+  "n_unique_brief_defect_pairs": 100,
+  "seeded_design": "explicit 100 unique brief/defect pairs, 10 cases per defect class",
+  "seeded_matrix_completed_at": "2026-11-30T02:34:07.137566+00:00",
+  "seeded_matrix_duration_seconds": 318.22260770003777
+}

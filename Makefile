@@ -13,5 +13,6 @@ smoke:
 	python scripts/check_gate.py runtime/smoke-results/summary.json
 eval:
 	python -m evals.run_eval
+	python -m evals.seeded_unique
 viewer:
 	npm run viewer

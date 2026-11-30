@@ -5,6 +5,8 @@
 
 **An open-source agent that turns a marketing brief into tested, on-brand React variants, verifies them in a real browser, and repairs its own code.** A Next.js workbench exposes the screenshots, exact DOM findings and targeted edits behind every pass or escalation.
 
+![PageForge: real browser evidence, targeted repairs, trajectory and audience comparison](assets/demo.gif)
+
 The no-key fixture demo exercises the same LangGraph, Vite, Chromium and ts-morph pipeline as the configurable model provider. Fixture results are software-validation evidence, **not an estimate of live LLM generation quality**. No conversion uplift or customer outcomes are claimed.
 
 ## Architecture
@@ -72,7 +74,24 @@ Failures and fixes are brand-scoped. PostgreSQL/pgvector stores deterministic 25
 
 ## Results
 
-The smoke suite caught **10/10 injected defect types**, with **0 false positives on four clean controls**. Nineteen Python unit tests and four AST patcher tests passed locally; PostgreSQL integration is exercised separately in CI. The full 30-brief / 100-defect benchmark is running; its table will be published from the generated JSON, not estimates.
+**Full fixture benchmark: 30 distinct briefs × four configurations, one sample brand and a controlled template family, real Chromium at three viewports.** Ten disjoint briefs warm memory; memory is frozen during held-out evaluation. These numbers measure controlled fault-injection workflows, **not live LLM quality or a causal prompting/memory advantage**.
+
+| Configuration | pass@1 | pass@3 | Mean repairs | Mean page latency | API cost/page |
+|---|---:|---:|---:|---:|---:|
+| Single-shot fixture | 20% | 20% | 0.00 | 3.41s | $0, fixture |
+| Whole-file repair fixture | 20% | 60% | 1.80 | 8.32s | $0, fixture |
+| DOM-grounded AST repair | 20% | 100% | 0.80 | 6.28s | $0, fixture |
+| AST repair + frozen warm memory | 80% | 100% | 0.20 | 3.93s | $0, fixture |
+
+**Validator test:** **100/100 distinct seeded brief/defect pairs caught**, ten classes × ten cases. **0/30 clean pages falsely rejected**. The shared brand/copy subset caught 60/60 faults; this is a common validator result, not a configuration-specific generation score. The raw Wilson interval for the 100-case recall is 96.3–100%, with substantial synthetic-cohort bias. No estimate of unseen-defect coverage is claimed.
+
+**Environment:** Windows, Python 3.12.10, Node 22.16.0, Chromium 159.0.8154.6. Latency includes builds, checks, patching and artifact writes on one development machine; it is not a production SLO. Token calls were zero; local compute/storage costs are excluded.
+
+**Workbench checks:** no horizontal overflow or serious/critical axe findings at 390, 768 and 1440px in the captured evidence view. This is automated coverage, not a complete accessibility audit. The CI also runs real pgvector integration and the full Compose queue/demo path.
+
+**Lighthouse:** one verified fixture page scored 97 performance, 100 accessibility, 96 best practices and 91 SEO in a simulated-mobile audit (Lighthouse 12.8.2). These are page-audit observations, not agent quality or conversion results.
+
+Inspect [all 120 run rows](evals/results/runs.json), [100 defect cases](evals/results/seeded_bugs.json), [aggregates and fingerprints](evals/results/summary.json), [viewer checks](evals/results/viewer.json), [Lighthouse output](evals/results/lighthouse.json) and a [real repair trace](assets/example-trace.json). Recompute the table and verify the captured source/input hashes with `python scripts/verify_results.py`.
 
 Live OpenAI/Ollama quality, API cost and generation latency have **not been measured**. An advisory copy judge is implemented but uncalibrated and never overrides deterministic browser failures.
 

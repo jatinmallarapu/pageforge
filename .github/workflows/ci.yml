@@ -36,6 +36,15 @@ jobs:
       - run: npm run test:patcher
       - run: npm run viewer:build
       - run: make smoke
+      - name: Check the workbench at three real viewport sizes
+        run: |
+          uvicorn pageforge.api:app --host 127.0.0.1 --port 8078 > runtime/api.log 2>&1 &
+          npm run viewer:start > runtime/viewer.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            curl --silent --fail http://127.0.0.1:3000 > /dev/null && break
+            sleep 1
+          done
+          node scripts/viewer-check.mjs
       - run: python scripts/lighthouse_demo.py --output runtime/lighthouse.json
       - uses: actions/upload-artifact@v4
         if: always()
@@ -44,6 +53,7 @@ jobs:
           path: |
             runtime/smoke-results/
             runtime/lighthouse.json
+            runtime/viewer-evidence/
   compose-smoke:
     runs-on: ubuntu-latest
     timeout-minutes: 30

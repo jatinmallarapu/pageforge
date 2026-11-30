@@ -129,7 +129,7 @@ export default function Home() {
   return (
     <div className="shell">
       <aside className="sidebar">
-        <a className="logo" href="/" aria-label="PageForge home">
+        <a className="logo" href="/" >
           <span className="logo-symbol">
             P<span>↗</span>
           </span>
@@ -321,7 +321,7 @@ export default function Home() {
                   </div>
                   <span className="preview-status">{current?.status}</span>
                 </div>
-                <div className={`page-preview ${viewport}`}>
+                <div className={`page-preview ${viewport}`} tabIndex={0} role="region" aria-label="Generated page preview">
                   {final?.screenshots?.[viewport] ? (
                     <div className="image-stack">
                       <img
@@ -408,7 +408,7 @@ export default function Home() {
                 </button>
               ))}
             </div>
-            <div className="inspection-content">
+            <div className="inspection-content" tabIndex={0} role="region" aria-label="Validation evidence details">
               {current ? (
                 <>
                   <div className="run-status">
@@ -551,7 +551,7 @@ export default function Home() {
                       <p className="subtle">
                         The source that produced this browser evidence.
                       </p>
-                      <pre>
+                      <pre tabIndex={0}>
                         {final?.source || "Waiting for the first build…"}
                       </pre>
                       {current.repairs.map((repair, i) => (
@@ -560,9 +560,9 @@ export default function Home() {
                             Repair {i + 1} · {repair.strategy}
                           </summary>
                           <h4>Before</h4>
-                          <pre>{repair.before_source}</pre>
+                          <pre tabIndex={0}>{repair.before_source}</pre>
                           <h4>After</h4>
-                          <pre>{repair.after_source}</pre>
+                          <pre tabIndex={0}>{repair.after_source}</pre>
                         </details>
                       ))}
                     </>

@@ -1,0 +1,1422 @@
+[
+  {
+    "case": 0,
+    "brief_id": "briefs-00",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 1,
+    "brief_id": "briefs-07",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 2,
+    "brief_id": "briefs-14",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 3,
+    "brief_id": "briefs-21",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 4,
+    "brief_id": "briefs-28",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 5,
+    "brief_id": "briefs-05",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 6,
+    "brief_id": "briefs-12",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 7,
+    "brief_id": "briefs-19",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 8,
+    "brief_id": "briefs-26",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 9,
+    "brief_id": "briefs-03",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 10,
+    "brief_id": "briefs-01",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 11,
+    "brief_id": "briefs-08",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 12,
+    "brief_id": "briefs-15",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 13,
+    "brief_id": "briefs-22",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 14,
+    "brief_id": "briefs-29",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 15,
+    "brief_id": "briefs-06",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 16,
+    "brief_id": "briefs-13",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 17,
+    "brief_id": "briefs-20",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 18,
+    "brief_id": "briefs-27",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 19,
+    "brief_id": "briefs-04",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 20,
+    "brief_id": "briefs-02",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 21,
+    "brief_id": "briefs-09",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 22,
+    "brief_id": "briefs-16",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 23,
+    "brief_id": "briefs-23",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 24,
+    "brief_id": "briefs-00",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 25,
+    "brief_id": "briefs-07",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 26,
+    "brief_id": "briefs-14",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 27,
+    "brief_id": "briefs-21",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 28,
+    "brief_id": "briefs-28",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 29,
+    "brief_id": "briefs-05",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 30,
+    "brief_id": "briefs-03",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 31,
+    "brief_id": "briefs-10",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 32,
+    "brief_id": "briefs-17",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 33,
+    "brief_id": "briefs-24",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 34,
+    "brief_id": "briefs-01",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 35,
+    "brief_id": "briefs-08",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 36,
+    "brief_id": "briefs-15",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 37,
+    "brief_id": "briefs-22",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 38,
+    "brief_id": "briefs-29",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 39,
+    "brief_id": "briefs-06",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 40,
+    "brief_id": "briefs-04",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 41,
+    "brief_id": "briefs-11",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 42,
+    "brief_id": "briefs-18",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 43,
+    "brief_id": "briefs-25",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 44,
+    "brief_id": "briefs-02",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 45,
+    "brief_id": "briefs-09",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 46,
+    "brief_id": "briefs-16",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 47,
+    "brief_id": "briefs-23",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 48,
+    "brief_id": "briefs-00",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 49,
+    "brief_id": "briefs-07",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 50,
+    "brief_id": "briefs-05",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 51,
+    "brief_id": "briefs-12",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 52,
+    "brief_id": "briefs-19",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 53,
+    "brief_id": "briefs-26",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 54,
+    "brief_id": "briefs-03",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 55,
+    "brief_id": "briefs-10",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 56,
+    "brief_id": "briefs-17",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 57,
+    "brief_id": "briefs-24",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 58,
+    "brief_id": "briefs-01",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 59,
+    "brief_id": "briefs-08",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 60,
+    "brief_id": "briefs-06",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 61,
+    "brief_id": "briefs-13",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 62,
+    "brief_id": "briefs-20",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 63,
+    "brief_id": "briefs-27",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 64,
+    "brief_id": "briefs-04",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 65,
+    "brief_id": "briefs-11",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 66,
+    "brief_id": "briefs-18",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 67,
+    "brief_id": "briefs-25",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 68,
+    "brief_id": "briefs-02",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 69,
+    "brief_id": "briefs-09",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 70,
+    "brief_id": "briefs-07",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 71,
+    "brief_id": "briefs-14",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 72,
+    "brief_id": "briefs-21",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 73,
+    "brief_id": "briefs-28",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 74,
+    "brief_id": "briefs-05",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 75,
+    "brief_id": "briefs-12",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 76,
+    "brief_id": "briefs-19",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 77,
+    "brief_id": "briefs-26",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 78,
+    "brief_id": "briefs-03",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 79,
+    "brief_id": "briefs-10",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 80,
+    "brief_id": "briefs-08",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 81,
+    "brief_id": "briefs-15",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 82,
+    "brief_id": "briefs-22",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 83,
+    "brief_id": "briefs-29",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 84,
+    "brief_id": "briefs-06",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 85,
+    "brief_id": "briefs-13",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 86,
+    "brief_id": "briefs-20",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 87,
+    "brief_id": "briefs-27",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 88,
+    "brief_id": "briefs-04",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 89,
+    "brief_id": "briefs-11",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 90,
+    "brief_id": "briefs-09",
+    "injected": "brand_color",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 91,
+    "brief_id": "briefs-16",
+    "injected": "missing_cta",
+    "caught": true,
+    "observed": [
+      "missing_cta"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 92,
+    "brief_id": "briefs-23",
+    "injected": "horizontal_overflow",
+    "caught": true,
+    "observed": [
+      "horizontal_overflow"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 93,
+    "brief_id": "briefs-00",
+    "injected": "banned_phrase",
+    "caught": true,
+    "observed": [
+      "banned_phrase"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 94,
+    "brief_id": "briefs-07",
+    "injected": "missing_disclaimer",
+    "caught": true,
+    "observed": [
+      "missing_disclaimer"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 95,
+    "brief_id": "briefs-14",
+    "injected": "a11y:image-alt",
+    "caught": true,
+    "observed": [
+      "a11y:image-alt"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 96,
+    "brief_id": "briefs-21",
+    "injected": "a11y:color-contrast",
+    "caught": true,
+    "observed": [
+      "a11y:color-contrast",
+      "brand_color"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 97,
+    "brief_id": "briefs-28",
+    "injected": "brand_font",
+    "caught": true,
+    "observed": [
+      "brand_font"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 98,
+    "brief_id": "briefs-05",
+    "injected": "brand_spacing",
+    "caught": true,
+    "observed": [
+      "brand_spacing"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  },
+  {
+    "case": 99,
+    "brief_id": "briefs-12",
+    "injected": "a11y:heading-order",
+    "caught": true,
+    "observed": [
+      "a11y:heading-order"
+    ],
+    "viewports": [
+      "mobile",
+      "tablet",
+      "desktop"
+    ]
+  }
+]

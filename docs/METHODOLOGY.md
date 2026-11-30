@@ -2,7 +2,7 @@
 
 The default provider is a deterministic React fixture generator with a documented fault schedule. Vite, Chromium, computed-style checks, axe and ts-morph run for real. There are no API calls, model weights or claims about live-model quality in these measurements.
 
-Thirty distinct audience-specific briefs cover ten synthetic product domains. Ten different calibration briefs warm the memory store, which is then **frozen during held-out evaluation**. Both brief sets and implementation files are fingerprinted. All four configurations use identical held-out briefs, brand contracts and viewports.
+Thirty distinct audience-specific briefs cover ten synthetic product domains. Ten different calibration briefs warm the memory store, which is then **frozen during held-out evaluation**. Both brief sets and implementation files are fingerprinted. All four configurations use identical held-out briefs, one Evergreen sample brand and viewports. The layouts come from a controlled template family, not independently generated designs.
 
 1. **Single:** render once, with no repair.
 2. **Repair:** whole-file fixture regeneration fixes the first reported failure class per turn. This is an intentionally constrained software baseline, not an LLM baseline.
@@ -18,7 +18,7 @@ The experiment cannot establish a causal prompting advantage or generalization t
 - Mean repairs: number of attempted repair operations, including unsuccessful repairs.
 - Latency: complete graph wall time, including build, browser checks, patching and artifact writes. One development-machine run; not a serving SLO, controlled microbenchmark or confidence interval over machines.
 - API cost: zero for fixtures. Live costs are unknown unless explicit input/output prices are configured. Local compute is excluded.
-- Seeded defect recall: matching validator code was found for an injected defect. Ten classes × ten cases give 100 single-defect pages. A defect can trigger several valid findings, but only its matching code counts toward recall.
+- Seeded defect recall: matching validator code was found for an injected defect. Ten classes × ten cases give 100 single-defect pages. The final explicit matrix in `evals/seeded_bugs/cases.json` uses 100 distinct brief/defect pairs. `make eval` runs the graph benchmark, then `evals.seeded_unique` replaces the preliminary seed schedule with this explicit matrix; unaffected trajectory timings are retained. A defect can trigger several valid findings, but only its matching code counts toward recall.
 - Clean false-positive rate: proportion of separately rendered clean pages with any gating finding.
 
 The seeded classes are wrong color, missing CTA, mobile overflow, banned phrase, missing disclaimer, missing image alt, low contrast, wrong font, off-scale spacing and heading-order violation. These cover the implemented rules, not every UI defect. Wilson intervals describe binomial uncertainty for this small synthetic cohort; they do not fix dataset bias.

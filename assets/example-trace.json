@@ -1,0 +1,305 @@
+{
+  "provider": "fixture",
+  "evidence_type": "deterministic_fixture_real_browser",
+  "brief": {
+    "id": "demo-1796004210676",
+    "product": "Fieldnote",
+    "audience": "Independent creative teams",
+    "goal": "a more focused working day",
+    "cta": "Explore the workspace",
+    "required_sections": [
+      "hero",
+      "features",
+      "proof",
+      "footer"
+    ]
+  },
+  "initial_findings": [
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingTop: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "mobile"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingRight: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "mobile"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingBottom: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "mobile"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingLeft: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "mobile"
+    },
+    {
+      "code": "brand_color",
+      "node": "headline",
+      "selector": "[data-pf-id=\"headline\"]",
+      "file": "App.tsx",
+      "line": 9,
+      "expected": "rgb(244, 243, 237), rgb(23, 44, 37), rgb(210, 237, 137), rgb(83, 102, 93), rgb(255, 255, 255)",
+      "actual": "rgb(255, 0, 255)",
+      "message": "Text color is not a brand token",
+      "viewport": "mobile"
+    },
+    {
+      "code": "missing_cta",
+      "node": "cta-slot",
+      "selector": "[data-pf-id=\"cta-slot\"]",
+      "file": "App.tsx",
+      "line": 11,
+      "expected": "Explore the workspace",
+      "actual": "",
+      "message": "No visible call to action",
+      "viewport": "mobile"
+    },
+    {
+      "code": "a11y:color-contrast",
+      "node": "headline",
+      "selector": "h1",
+      "file": "App.tsx",
+      "line": 9,
+      "viewport": "mobile",
+      "expected": "Elements must meet minimum color contrast ratio thresholds",
+      "actual": "",
+      "message": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingTop: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "tablet"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingRight: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "tablet"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingBottom: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "tablet"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingLeft: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "tablet"
+    },
+    {
+      "code": "brand_color",
+      "node": "headline",
+      "selector": "[data-pf-id=\"headline\"]",
+      "file": "App.tsx",
+      "line": 9,
+      "expected": "rgb(244, 243, 237), rgb(23, 44, 37), rgb(210, 237, 137), rgb(83, 102, 93), rgb(255, 255, 255)",
+      "actual": "rgb(255, 0, 255)",
+      "message": "Text color is not a brand token",
+      "viewport": "tablet"
+    },
+    {
+      "code": "missing_cta",
+      "node": "cta-slot",
+      "selector": "[data-pf-id=\"cta-slot\"]",
+      "file": "App.tsx",
+      "line": 11,
+      "expected": "Explore the workspace",
+      "actual": "",
+      "message": "No visible call to action",
+      "viewport": "tablet"
+    },
+    {
+      "code": "a11y:color-contrast",
+      "node": "headline",
+      "selector": "h1",
+      "file": "App.tsx",
+      "line": 9,
+      "viewport": "tablet",
+      "expected": "Elements must meet minimum color contrast ratio thresholds",
+      "actual": "",
+      "message": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingTop: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "desktop"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingRight: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "desktop"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingBottom: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "desktop"
+    },
+    {
+      "code": "brand_spacing",
+      "node": "page",
+      "selector": "[data-pf-id=\"page\"]",
+      "file": "App.tsx",
+      "line": 2,
+      "expected": "0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96",
+      "actual": "paddingLeft: 13px",
+      "message": "Spacing is outside the token scale",
+      "viewport": "desktop"
+    },
+    {
+      "code": "brand_color",
+      "node": "headline",
+      "selector": "[data-pf-id=\"headline\"]",
+      "file": "App.tsx",
+      "line": 9,
+      "expected": "rgb(244, 243, 237), rgb(23, 44, 37), rgb(210, 237, 137), rgb(83, 102, 93), rgb(255, 255, 255)",
+      "actual": "rgb(255, 0, 255)",
+      "message": "Text color is not a brand token",
+      "viewport": "desktop"
+    },
+    {
+      "code": "missing_cta",
+      "node": "cta-slot",
+      "selector": "[data-pf-id=\"cta-slot\"]",
+      "file": "App.tsx",
+      "line": 11,
+      "expected": "Explore the workspace",
+      "actual": "",
+      "message": "No visible call to action",
+      "viewport": "desktop"
+    },
+    {
+      "code": "a11y:color-contrast",
+      "node": "headline",
+      "selector": "h1",
+      "file": "App.tsx",
+      "line": 9,
+      "viewport": "desktop",
+      "expected": "Elements must meet minimum color contrast ratio thresholds",
+      "actual": "",
+      "message": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+    }
+  ],
+  "final_findings": [],
+  "patches": [
+    [
+      {
+        "kind": "set_style",
+        "target": "page",
+        "key": "padding",
+        "value": 24
+      },
+      {
+        "kind": "set_style",
+        "target": "headline",
+        "key": "color",
+        "value": "var(--ink)"
+      },
+      {
+        "kind": "add_cta",
+        "target": "cta-slot",
+        "key": "",
+        "value": "Explore the workspace"
+      }
+    ]
+  ],
+  "events": [
+    {
+      "stage": "plan",
+      "elapsed_ms": 72.66,
+      "detail": "hero \u2192 features \u2192 proof \u2192 footer"
+    },
+    {
+      "stage": "generate",
+      "elapsed_ms": 77.68,
+      "detail": "provider=fixture; memory_recipes=0"
+    },
+    {
+      "stage": "check",
+      "elapsed_ms": 79.67,
+      "detail": "attempt=0; viewports=390,768,1440"
+    },
+    {
+      "stage": "repair",
+      "elapsed_ms": 12372.26,
+      "detail": "strategy=DOM-grounded AST"
+    },
+    {
+      "stage": "check",
+      "elapsed_ms": 14503.37,
+      "detail": "attempt=1; viewports=390,768,1440"
+    },
+    {
+      "stage": "finish",
+      "elapsed_ms": 24541.12,
+      "detail": "passed"
+    }
+  ]
+}
