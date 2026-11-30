@@ -1,0 +1,73 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: pageforge
+      POSTGRES_PASSWORD: local-demo-only
+      POSTGRES_DB: pageforge
+    volumes: ["database:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pageforge"]
+      interval: 5s
+      retries: 15
+  redis:
+    image: redis:7.4-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 15
+  api:
+    build: .
+    ports: ["127.0.0.1:8078:8078"]
+    environment:
+      REDIS_URL: redis://redis:6379
+      PAGEFORGE_ALLOW_LIVE: ${PAGEFORGE_ALLOW_LIVE:-0}
+      PAGEFORGE_SANDBOX: file_queue
+    volumes: ["runtime:/app/runtime"]
+    depends_on:
+      redis: {condition: service_healthy}
+  worker:
+    build: .
+    command: ["arq", "pageforge.worker.WorkerSettings"]
+    environment:
+      REDIS_URL: redis://redis:6379
+      DATABASE_URL: postgresql://pageforge:local-demo-only@postgres:5432/pageforge
+      PAGEFORGE_SANDBOX: file_queue
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      PAGEFORGE_MODEL: ${PAGEFORGE_MODEL:-gpt-4.1-mini}
+      INPUT_USD_PER_MILLION: ${INPUT_USD_PER_MILLION:-}
+      OUTPUT_USD_PER_MILLION: ${OUTPUT_USD_PER_MILLION:-}
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
+    volumes: ["runtime:/app/runtime"]
+    depends_on:
+      redis: {condition: service_healthy}
+      postgres: {condition: service_healthy}
+  sandbox:
+    build: .
+    command: ["node", "sandbox/daemon.mjs"]
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 256
+    mem_limit: 2g
+    cpus: 2
+    shm_size: 256m
+    tmpfs: ["/tmp:size=256m,mode=1777"]
+    volumes: ["runtime:/app/runtime"]
+  viewer:
+    build:
+      context: .
+      dockerfile: viewer/Dockerfile
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      API_URL: http://api:8078
+    depends_on: [api]
+  jaeger:
+    image: jaegertracing/all-in-one:1.68.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: 'true'
+    ports: ["127.0.0.1:16686:16686"]
+volumes:
+  runtime:
+  database:
