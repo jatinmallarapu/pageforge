@@ -29,7 +29,21 @@ def health():
 
 async def local_job(run_id, request):
     async with local_limit:
-        await run_agent(run_id, request)
+        try:
+            await run_agent(run_id, request)
+        except Exception:
+            write_report(
+                run_id,
+                {
+                    "id": run_id,
+                    "status": "error",
+                    "request": request.model_dump(),
+                    "error": "Local worker initialization failed; inspect service logs.",
+                    "attempts": [],
+                    "repairs": [],
+                    "events": [],
+                },
+            )
 
 
 @app.post("/runs", status_code=202)

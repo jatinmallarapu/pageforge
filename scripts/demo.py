@@ -24,7 +24,7 @@ for _ in range(60):
     try:
         fetch("/health")
         break
-    except (urllib.error.URLError, TimeoutError):
+    except (OSError, TimeoutError):
         time.sleep(1)
 else:
     raise SystemExit("API did not become ready")

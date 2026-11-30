@@ -3,7 +3,6 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import http from 'node:http';
 import lighthouse from 'lighthouse';
-import { launch } from 'chrome-launcher';
 import { chromium } from 'playwright';
 const root = path.resolve(process.argv[2], 'dist');
 const server = http.createServer(async (req,res) => {
@@ -16,13 +15,16 @@ const server = http.createServer(async (req,res) => {
   } catch {res.writeHead(404).end();}
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
-let chrome;
+let browser;
+const lease=http.createServer();await new Promise(resolve=>lease.listen(0,"127.0.0.1",resolve));
+const debugPort=lease.address().port;await new Promise(resolve=>lease.close(resolve));
 try {
-  chrome=await launch({chromePath:chromium.executablePath(),chromeFlags:['--headless=new','--no-sandbox','--disable-dev-shm-usage']});
-  const report=await lighthouse(`http://127.0.0.1:${server.address().port}`,{port:chrome.port,output:'json',logLevel:'error',onlyCategories:['performance','accessibility','best-practices','seo']});
+  browser=await chromium.launch({headless:true,args:[`--remote-debugging-port=${debugPort}`,"--remote-debugging-address=127.0.0.1",...(process.env.PF_CONTAINER ? ["--no-sandbox"] : [])]});
+  console.error("Lighthouse: Chromium connected");
+  const report=await lighthouse(`http://127.0.0.1:${server.address().port}`,{port:debugPort,hostname:'127.0.0.1',output:'json',logLevel:'error',onlyCategories:['performance','accessibility','best-practices','seo']});
   console.log(JSON.stringify({lighthouse_version:report.lhr.lighthouseVersion,form_factor:report.lhr.configSettings.formFactor,
     scores:Object.fromEntries(Object.entries(report.lhr.categories).map(([key,value])=>[key,value.score])),
     lcp_ms:report.lhr.audits['largest-contentful-paint'].numericValue,
     cls:report.lhr.audits['cumulative-layout-shift'].numericValue,
     scope:'one generated fixture page; simulated mobile audit; not a conversion or field-performance estimate'}));
-} finally {await chrome?.kill();await new Promise(resolve=>server.close(resolve));}
+} finally {await browser?.close();server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}
