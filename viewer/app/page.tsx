@@ -1,4 +1,5 @@
 "use client";
+// Generated code stays outside this origin; the workbench displays evidence artifacts.
 import { useEffect, useState } from "react";
 
 type Finding = {

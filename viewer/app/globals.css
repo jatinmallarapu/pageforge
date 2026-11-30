@@ -1053,3 +1053,6 @@ summary {
 .topbar,.eyebrow,.intro-copy,.brief-bar label,.brand-token,.results-header h2 span,.results-header p,.small-label,.subtle,.variant-tabs button,.variant-tabs small,.browser-chrome,.preview-status,.preview-footer,.inspection-tabs button,.stat-row span,.rule-row p,.evidence-note,.workspace-footer,.finding-location,.finding code,.finding p,.finding p>span,.findings-title>span,.history-item p,.history-item code,.trace p,.trace>span,.diff-slider,.loop-diagram small,.loop-diagram>i,.brief-number,.viewports button,.compare-audiences,.inspection-placeholder,.empty-preview{color:#52614d}
 .intro h1 em{color:#6b7e5c}.status-label.passed,.rule-check{color:#45612e}.status-label,.rule-pending{color:#6d592f}
 .subtle,.eyebrow,.brief-bar label,.brand-token,.results-header h2 span,.results-header p,.small-label,.variant-tabs button,.variant-tabs small,.browser-chrome,.preview-status,.preview-footer,.inspection-tabs button,.stat-row span,.rule-row p,.evidence-note,.workspace-footer,.finding-location,.finding code,.finding p,.finding p>span,.history-item p,.history-item code,.trace p,.trace>span,.loop-diagram small,.diff-slider,pre{font-size:10px}
+
+/* Shortcut metadata remains readable with Linux fallback glyph fonts. */
+.workspace-label > span { color: #aebcaf; }

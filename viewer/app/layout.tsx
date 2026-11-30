@@ -1,3 +1,4 @@
+// Keep document metadata static while the client page manages run state.
 import type { Metadata } from "next";
 import "./globals.css";
 export const metadata: Metadata = {
