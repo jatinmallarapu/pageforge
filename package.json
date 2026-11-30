@@ -1,0 +1,33 @@
+{
+  "name": "pageforge-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "viewer": "next dev viewer --hostname 127.0.0.1 --port 3000",
+    "viewer:build": "next build viewer",
+    "viewer:start": "next start viewer --hostname 0.0.0.0 --port 3000",
+    "test:patcher": "node --test sandbox/patch.test.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@tailwindcss/vite": "4.3.5",
+    "@vitejs/plugin-react": "6.3.0",
+    "axe-core": "4.14.1",
+    "lighthouse": "12.8.2",
+    "next": "16.4.6",
+    "playwright": "1.65.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "ts-morph": "28.0.0",
+    "vite": "8.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.29",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.1.6",
+    "typescript": "5.8.3"
+  }
+}

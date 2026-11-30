@@ -1,0 +1,46 @@
+{
+  "brief": {
+    "id": "briefs-04",
+    "product": "Sagewell",
+    "audience": "clinic administrators at independent practices",
+    "goal": "a calmer appointment workflow",
+    "cta": "Explore the workflow"
+  },
+  "brand": {
+    "name": "Evergreen",
+    "colors": {
+      "surface": "#f4f3ed",
+      "ink": "#172c25",
+      "accent": "#d2ed89",
+      "muted": "#53665d",
+      "white": "#ffffff"
+    },
+    "fonts": [
+      "Arial",
+      "sans-serif"
+    ],
+    "spacing": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      64,
+      80,
+      96
+    ],
+    "banned_phrases": [
+      "guaranteed profits",
+      "risk-free",
+      "best in the world"
+    ],
+    "disclaimer": "Illustrative demo. No customer outcomes are guaranteed."
+  },
+  "provider": "fixture",
+  "config": "grounded"
+}
