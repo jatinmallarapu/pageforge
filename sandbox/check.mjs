@@ -8,6 +8,7 @@ import react from '@vitejs/plugin-react';
 import tailwind from '@tailwindcss/vite';
 import { chromium } from 'playwright';
 import { instrument, digest } from './ast.mjs';
+import { keyboardFindings } from './keyboard.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const axe = await fs.readFile(path.join(here, '../node_modules/axe-core/axe.min.js'), 'utf8');
@@ -106,7 +107,9 @@ export async function check(data, sharedBrowser = null) {
       const filename = `${viewport}.png`;
       await page.screenshot({ path: path.join(folder, filename), fullPage: true, animations: 'disabled' });
       screenshots[viewport] = filename;
-      result.viewports[viewport] = { ...size, axe_violations: accessibility.violations.length };
+      const keyboard = await keyboardFindings(page, annotated.map, viewport);
+      issues.push(...keyboard);
+      result.viewports[viewport] = { ...size, axe_violations: accessibility.violations.length, keyboard_findings: keyboard.length };
       await page.close();
     }
   } finally { if (!sharedBrowser) await browser?.close(); await new Promise(resolve => server.close(resolve)); }

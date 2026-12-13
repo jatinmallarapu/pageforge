@@ -11,6 +11,7 @@ test:
 smoke:
 	python -m evals.run_eval --smoke --output runtime/smoke-results
 	python scripts/check_gate.py runtime/smoke-results/summary.json
+	node sandbox/keyboard-fixtures.mjs runtime/smoke-results/keyboard.json
 eval:
 	python -m evals.run_eval
 	python -m evals.seeded_unique

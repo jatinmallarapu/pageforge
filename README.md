@@ -65,6 +65,7 @@ Every generation is built with Vite, then rendered in actual Chromium at **390×
 | Brand | Computed colors, font family and spacing vs brand tokens | Literal JSX style edits |
 | Layout | Bounding boxes outside each viewport | Targeted width/max-width edits |
 | Accessibility | axe-core serious/critical findings plus heading order | Safe supported attribute edits; otherwise escalation |
+| Keyboard | Chromium Tab stops, focused element, computed focus styles and viewport | Review findings for missing focus indication and suspicious tab order |
 | Copy | Visible CTA, required disclaimer, banned phrases, required sections | Targeted text/CTA edits |
 | Source mapping | Stable `data-pf-id`, component file and source line | Patch targets the exact JSX node |
 
@@ -73,6 +74,8 @@ The patcher uses ts-morph to find nodes and edit literal style objects or AST-lo
 Failures and fixes are brand-scoped. PostgreSQL/pgvector stores deterministic 256-dimensional hashing vectors; SQLite offers the same retrieval contract for local demos. These are lexical hashing vectors, not a paid or learned semantic embedding model. [Implementation and measurement details](docs/METHODOLOGY.md).
 
 ## Results
+
+The recorded results below come from revision `46610ffd5de967ec86d5b04e2d28e097680eee9d`, before the keyboard checks. Run `python scripts/verify_results.py` from that revision to verify their source and input fingerprints.
 
 **Full fixture benchmark: 30 distinct briefs × four configurations, one sample brand and a controlled template family, real Chromium at three viewports.** Ten disjoint briefs warm memory; memory is frozen during held-out evaluation. These numbers measure controlled fault-injection workflows, **not live LLM quality or a causal prompting/memory advantage**.
 
@@ -91,7 +94,7 @@ Failures and fixes are brand-scoped. PostgreSQL/pgvector stores deterministic 25
 
 **Lighthouse:** one verified fixture page scored 97 performance, 100 accessibility, 96 best practices and 91 SEO in a simulated-mobile audit (Lighthouse 12.8.2). These are page-audit observations, not agent quality or conversion results.
 
-Inspect [all 120 run rows](evals/results/runs.json), [100 defect cases](evals/results/seeded_bugs.json), [aggregates and fingerprints](evals/results/summary.json), [viewer checks](evals/results/viewer.json), [Lighthouse output](evals/results/lighthouse.json) and a [real repair trace](assets/example-trace.json). Recompute the table and verify the captured source/input hashes with `python scripts/verify_results.py`.
+Inspect [all 120 run rows](evals/results/runs.json), [100 defect cases](evals/results/seeded_bugs.json), [aggregates and fingerprints](evals/results/summary.json), [viewer checks](evals/results/viewer.json), [Lighthouse output](evals/results/lighthouse.json) and a [real repair trace](assets/example-trace.json).
 
 Live OpenAI/Ollama quality, API cost and generation latency have **not been measured**. An advisory copy judge is implemented but uncalibrated and never overrides deterministic browser failures.
 
